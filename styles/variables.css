@@ -1,6 +1,6 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
 :root {
-    --variable-font-main: 'Inter-Variable';
+    --variable-font-main: 'Inter';
     --variable-font: 'PressStart2P';
     --system-font: sans-serif;
     --color-text: rgba(0, 0, 0, 1);
