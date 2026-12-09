@@ -55,6 +55,16 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 8px;
+  margin: auto;
+  margin-top: 52px;
+  margin-bottom: 100px;
+  border: var(--outline-main);
+  padding-inline-start: 20px;
+  padding-inline-end: 20px;
+  padding-block-start: 15px;
+  padding-block-end: 15px;
+  text-wrap: nowrap;
 }
 
 .post_block {
@@ -67,6 +77,8 @@
 .text-dialog {
   align-self: center;
   text-transform: uppercase;
+  line-height: var(--line-height-dialog);
+  text-wrap: wrap;
 }
 
 .button__text {
@@ -229,19 +241,6 @@ svg.like-icon {
   block-size: 38px;
 }
 
-.save {
-  gap: 8px;
-  margin: auto;
-  margin-top: 52px;
-  margin-bottom: 100px;
-  border: var(--outline-main);
-  padding-inline-start: 20px;
-  padding-inline-end: 20px;
-  padding-block-start: 15px;
-  padding-block-end: 15px;
-  text-wrap: nowrap;
-}
-
 .button {
   position: relative;
   overflow: hidden;
@@ -398,11 +397,6 @@ dialog::backdrop {
   -webkit-backdrop-filter: brightness(25%);
   backdrop-filter: brightness(25%);
 } 
-
-.text-dialog {
-  line-height: var(--line-height-dialog);
-  text-wrap: wrap;
-}
 
 .dialog-button {
   align-items: center;
