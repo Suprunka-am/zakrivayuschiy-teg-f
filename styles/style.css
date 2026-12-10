@@ -209,7 +209,6 @@
   font-size: var(--fsize-main);
   font-weight: var(--fweight-main);
   font-variation-settings: 'wght' var(--fweight-main);
-  line-height: var(--line-height-text);
   letter-spacing: normal;
 }
 
