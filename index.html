@@ -312,7 +312,7 @@
                         </p>
                     </div>
                     <div class="section_button" aria-hidden="true">
-                        <button class="button card__icon-button" type="button">
+                        <button class="card__icon-button" type="button">
                             <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" fill="none">
                                 <g class="heart">
                                     <path
@@ -337,12 +337,16 @@
                 </li>
             </ul>
             <button type="button" class="button save" aria-controls="dialog" onclick="window['dialog'].showModal()">
-                 <img src="./svg/floppy.svg" alt="Иконка дискеты"> 
+                <svg class="floppy" viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg">
+                    <use href="./svg/floppy.svg#floppy"></use>
+                </svg>
                 <span class="button__text">Сохранить на память</span>
             </button>
             <dialog class="dialog" id="dialog" aria-label="Кнопка для сохранения">
                 <div class="section-dialog">
-                    <img src="./svg/floppy.svg" alt="Иконка дискеты"> 
+                    <svg class="floppy-dialog" viewBox="0 0 39 39" xmlns="http://www.w3.org/2000/svg">
+                        <use href="./svg/floppy.svg#floppy"></use>
+                    </svg>
                     <p class="button__text text-dialog">
                         Вставьте дискету, чтобы продолжить
                     </p>

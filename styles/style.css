@@ -30,6 +30,9 @@
   min-inline-size: 320px;
   inline-size: 100%;
   font-variation-settings: 'wght' var(--fweight-main, 400);
+  font-family: var(--variable-font-main), sans-serif;
+  font-weight: var(--fweight-main);
+  line-height: var(--line-height-text);
 }
 
 .header {
@@ -57,7 +60,7 @@
   align-items: center;
   gap: 8px;
   margin: auto;
-  margin-top: 52px;
+  margin-block-start: 50px;
   margin-bottom: 100px;
   border: var(--outline-main);
   padding-inline-start: 20px;
@@ -85,6 +88,7 @@
   align-items: center;
   color: var(--accent-color-text);
   font-size:  0.875rem;
+  line-height: var(--line-height-text-botton);
 }
 
 .header_logo {
@@ -104,6 +108,7 @@
   margin-top: 20px;
   font-size: clamp(0.875rem, 0.6768rem + 0.8458vw, 1.438rem);
   text-transform: uppercase;
+  line-height: 1;
 }
 
 .post_section {
@@ -121,9 +126,11 @@
   border-bottom: var(--outline-main);
   padding-inline: 10px;
   padding-block-start: 4px;
-  padding-block-end: 6px;
+  padding-block-end: 5px;
   font-size: inherit;
   font-variation-settings: 'wght' var(--fweight-title, 700);
+  line-height: var(--line-height-text);
+  font-weight: var(--fweight-title);
 }
 
 .card__image {
@@ -195,9 +202,16 @@
 }
 
 .post_text {
-  border-block-start: var(--outline-main);
+  /* border-block-start: var(--outline-main); */
+    border-block-start: none;
   padding: var(--padding-text);
   line-height: var(--line-height-text);
+  font-family: var(--variable-font-main), sans-serif;
+  font-size: var(--fsize-main);
+  font-weight: var(--fweight-main);
+  font-variation-settings: 'wght' var(--fweight-main);
+  line-height: var(--line-height-text);
+  letter-spacing: normal;
 }
 
 .text:not(:last-child) {
@@ -286,21 +300,26 @@ svg {
   flex-shrink: 0;
 }
 
-.floppy {
-  width: 28px;
-}
-
 .button__text,
-.floppy,
-.floppy-dialog {
+.floppy {
   position: relative;
   z-index: 2;
-  color: var(--accent-color-text);
+  color: #fff;
   mix-blend-mode: difference;
+}
+
+.floppy {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
 }
 
 .floppy-dialog {
   width: 39px;
+  height: 39px;
+  color: #000;
+  flex-shrink: 0;
+  mix-blend-mode: normal;
 }
 
 .like-icon:hover .main-body {
@@ -417,6 +436,7 @@ dialog::backdrop {
 
   svg.floppy {
     width: 21px;
+    height: 21px;
   }
 
   .dialog {
